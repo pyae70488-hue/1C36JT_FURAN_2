@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05CB5E9F-B87D-4FA2-99AE-2A09DE110FB9}|Enshu3_2_Test\\Enshu3_2_Test.csproj|c:\\users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\enshu3_2\\enshu3_2_test\\weightchecker_test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05CB5E9F-B87D-4FA2-99AE-2A09DE110FB9}|Enshu3_2_Test\\Enshu3_2_Test.csproj|solutionrelative:enshu3_2_test\\weightchecker_test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC248A29-CCA7-42CF-A804-EB9DA3CB0DE6}|Enshu3_2\\Enshu3_2.csproj|c:\\users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\enshu3_2\\enshu3_2\\weightchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC248A29-CCA7-42CF-A804-EB9DA3CB0DE6}|Enshu3_2\\Enshu3_2.csproj|solutionrelative:enshu3_2\\weightchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC248A29-CCA7-42CF-A804-EB9DA3CB0DE6}|Enshu3_2\\Enshu3_2.csproj|c:\\users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\enshu3_2\\enshu3_2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC248A29-CCA7-42CF-A804-EB9DA3CB0DE6}|Enshu3_2\\Enshu3_2.csproj|solutionrelative:enshu3_2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC248A29-CCA7-42CF-A804-EB9DA3CB0DE6}|Enshu3_2\\Enshu3_2.csproj|c:\\users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\enshu3_2\\enshu3_2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BC248A29-CCA7-42CF-A804-EB9DA3CB0DE6}|Enshu3_2\\Enshu3_2.csproj|solutionrelative:enshu3_2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05CB5E9F-B87D-4FA2-99AE-2A09DE110FB9}|Enshu3_2_Test\\Enshu3_2_Test.csproj|c:\\users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\enshu3_2\\enshu3_2_test\\enshu3_2_test.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{05CB5E9F-B87D-4FA2-99AE-2A09DE110FB9}|Enshu3_2_Test\\Enshu3_2_Test.csproj|solutionrelative:enshu3_2_test\\enshu3_2_test.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Enshu3_2_Test",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\Enshu3_2_Test\\Enshu3_2_Test.csproj",
+              "RelativeDocumentMoniker": "Enshu3_2_Test\\Enshu3_2_Test.csproj",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\Enshu3_2_Test\\Enshu3_2_Test.csproj",
+              "RelativeToolTip": "Enshu3_2_Test\\Enshu3_2_Test.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-16T07:05:04.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeightChecker_Test.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\Enshu3_2_Test\\WeightChecker_Test.cs",
+              "RelativeDocumentMoniker": "Enshu3_2_Test\\WeightChecker_Test.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\Enshu3_2_Test\\WeightChecker_Test.cs",
+              "RelativeToolTip": "Enshu3_2_Test\\WeightChecker_Test.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAIoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T06:58:29.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeightChecker.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\Enshu3_2\\WeightChecker.cs",
+              "RelativeDocumentMoniker": "Enshu3_2\\WeightChecker.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\Enshu3_2\\WeightChecker.cs",
+              "RelativeToolTip": "Enshu3_2\\WeightChecker.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwCQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T06:43:51.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{228e1580-0ef9-329a-bf07-81ebc3dcbf7e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\Enshu3_2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Enshu3_2\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\Enshu3_2\\MainWindow.xaml",
+              "RelativeToolTip": "Enshu3_2\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-08T23:56:17.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\Enshu3_2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Enshu3_2\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\03_\u7B2C\uFF13\u56DE\\Enshu3_2\\Enshu3_2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Enshu3_2\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T23:56:13.955Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

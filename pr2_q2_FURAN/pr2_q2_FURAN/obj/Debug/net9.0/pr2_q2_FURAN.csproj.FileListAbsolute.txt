@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\obj\Debug\net9.0\pr2_q2_FURAN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\obj\Debug\net9.0\pr2_q2_FURAN.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\obj\Debug\net9.0\pr2_q2_FURAN.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\obj\Debug\net9.0\pr2_q2_FURAN.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\bin\Debug\net9.0\pr2_q2_FURAN.exe
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\bin\Debug\net9.0\pr2_q2_FURAN.deps.json
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\bin\Debug\net9.0\pr2_q2_FURAN.runtimeconfig.json
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\bin\Debug\net9.0\pr2_q2_FURAN.dll
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\bin\Debug\net9.0\pr2_q2_FURAN.pdb
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\obj\Debug\net9.0\pr2_q2_FURAN.dll
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\obj\Debug\net9.0\refint\pr2_q2_FURAN.dll
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\obj\Debug\net9.0\pr2_q2_FURAN.pdb
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\obj\Debug\net9.0\pr2_q2_FURAN.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\pr2_q2_FURAN\pr2_q2_FURAN\obj\Debug\net9.0\ref\pr2_q2_FURAN.dll

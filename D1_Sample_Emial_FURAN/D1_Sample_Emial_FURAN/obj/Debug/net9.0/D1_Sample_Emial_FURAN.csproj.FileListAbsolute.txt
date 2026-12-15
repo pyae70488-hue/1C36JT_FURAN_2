@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\bin\Debug\net9.0\D1_Sample_Emial_FURAN.exe
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\bin\Debug\net9.0\D1_Sample_Emial_FURAN.deps.json
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\bin\Debug\net9.0\D1_Sample_Emial_FURAN.runtimeconfig.json
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\bin\Debug\net9.0\D1_Sample_Emial_FURAN.dll
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\bin\Debug\net9.0\D1_Sample_Emial_FURAN.pdb
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\obj\Debug\net9.0\D1_Sample_Emial_FURAN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\obj\Debug\net9.0\D1_Sample_Emial_FURAN.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\obj\Debug\net9.0\D1_Sample_Emial_FURAN.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\obj\Debug\net9.0\D1_Sample_Emial_FURAN.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\obj\Debug\net9.0\D1_Sample_Emial_FURAN.dll
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\obj\Debug\net9.0\refint\D1_Sample_Emial_FURAN.dll
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\obj\Debug\net9.0\D1_Sample_Emial_FURAN.pdb
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\obj\Debug\net9.0\D1_Sample_Emial_FURAN.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\D1_Sample_Emial_FURAN\D1_Sample_Emial_FURAN\obj\Debug\net9.0\ref\D1_Sample_Emial_FURAN.dll

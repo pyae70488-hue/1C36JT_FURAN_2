@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Enshu6_1_1C36JT/1.0.0": {
+        "runtime": {
+          "Enshu6_1_1C36JT.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Enshu6_1_1C36JT/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

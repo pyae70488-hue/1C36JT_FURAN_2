@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pr2_q1_FURAN", "pr2_q1_FURAN\pr2_q1_FURAN.csproj", "{4C2E1F20-C8A7-4216-B09A-BB91D2707C13}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C2E1F20-C8A7-4216-B09A-BB91D2707C13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C2E1F20-C8A7-4216-B09A-BB91D2707C13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C2E1F20-C8A7-4216-B09A-BB91D2707C13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C2E1F20-C8A7-4216-B09A-BB91D2707C13}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E004478-C186-4BA9-91B9-E9F95249F768}
+	EndGlobalSection
+EndGlobal

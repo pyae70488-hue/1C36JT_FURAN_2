@@ -1,0 +1,5 @@
+C:\Users\pyae7\source\repos\Enshu8_1\Enshu8_1_Test\obj\Debug\net9.0\Enshu8_1_Test.csproj.AssemblyReference.cache
+C:\Users\pyae7\source\repos\Enshu8_1\Enshu8_1_Test\obj\Debug\net9.0\Enshu8_1_Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\Enshu8_1\Enshu8_1_Test\obj\Debug\net9.0\Enshu8_1_Test.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\Enshu8_1\Enshu8_1_Test\obj\Debug\net9.0\Enshu8_1_Test.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\Enshu8_1\Enshu8_1_Test\obj\Debug\net9.0\Enshu8_1_Test.csproj.CoreCompileInputs.cache

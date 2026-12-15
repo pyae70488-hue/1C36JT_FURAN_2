@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\obj\Debug\net8.0\renshuu8-2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\obj\Debug\net8.0\renshuu8-2.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\obj\Debug\net8.0\renshuu8-2.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\obj\Debug\net8.0\renshuu8-2.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\bin\Debug\net8.0\renshuu8-2.exe
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\bin\Debug\net8.0\renshuu8-2.deps.json
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\bin\Debug\net8.0\renshuu8-2.runtimeconfig.json
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\bin\Debug\net8.0\renshuu8-2.dll
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\bin\Debug\net8.0\renshuu8-2.pdb
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\obj\Debug\net8.0\renshuu8-2.dll
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\obj\Debug\net8.0\refint\renshuu8-2.dll
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\obj\Debug\net8.0\renshuu8-2.pdb
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\obj\Debug\net8.0\renshuu8-2.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\renshuu8-2\renshuu8-2\obj\Debug\net8.0\ref\renshuu8-2.dll

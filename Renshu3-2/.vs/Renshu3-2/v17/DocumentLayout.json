@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pyae7\\source\\repos\\Renshu3-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{563C9D50-DD93-422F-8840-6785C7E1E30C}|Renshu3-2\\Renshu3-2.csproj|c:\\users\\pyae7\\source\\repos\\renshu3-2\\renshu3-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{563C9D50-DD93-422F-8840-6785C7E1E30C}|Renshu3-2\\Renshu3-2.csproj|solutionrelative:renshu3-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\Renshu3-2\\Renshu3-2\\Program.cs",
+              "RelativeDocumentMoniker": "Renshu3-2\\Program.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\Renshu3-2\\Renshu3-2\\Program.cs",
+              "RelativeToolTip": "Renshu3-2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T01:08:05.902Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

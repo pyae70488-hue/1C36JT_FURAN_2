@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\bin\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.exe
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\bin\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.deps.json
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\bin\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.runtimeconfig.json
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\bin\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.dll
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\bin\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.pdb
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\obj\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\obj\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\obj\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\obj\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\obj\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.dll
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\obj\Debug\net8.0\refint\1C36JT_ピュフラン_kadai2_1.dll
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\obj\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.pdb
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\obj\Debug\net8.0\1C36JT_ピュフラン_kadai2_1.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\1C36JT_ピュフラン_kadai2_1\1C36JT_ピュフラン_kadai2_1\obj\Debug\net8.0\ref\1C36JT_ピュフラン_kadai2_1.dll

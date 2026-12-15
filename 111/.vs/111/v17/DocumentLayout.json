@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pyae7\\source\\repos\\111\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2286CAA-4509-432C-B5BB-82801878B5AB}|111\\111.csproj|c:\\users\\pyae7\\source\\repos\\111\\111\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2286CAA-4509-432C-B5BB-82801878B5AB}|111\\111.csproj|solutionrelative:111\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\111\\111\\Program.cs",
+              "RelativeDocumentMoniker": "111\\Program.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\111\\111\\Program.cs",
+              "RelativeToolTip": "111\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T02:18:01.963Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

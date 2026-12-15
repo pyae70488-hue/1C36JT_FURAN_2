@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\bin\Debug\net8.0\練習問題３－１.exe
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\bin\Debug\net8.0\練習問題３－１.deps.json
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\bin\Debug\net8.0\練習問題３－１.runtimeconfig.json
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\bin\Debug\net8.0\練習問題３－１.dll
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\bin\Debug\net8.0\練習問題３－１.pdb
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\obj\Debug\net8.0\練習問題３－１.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\obj\Debug\net8.0\練習問題３－１.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\obj\Debug\net8.0\練習問題３－１.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\obj\Debug\net8.0\練習問題３－１.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\obj\Debug\net8.0\練習問題３－１.dll
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\obj\Debug\net8.0\refint\練習問題３－１.dll
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\obj\Debug\net8.0\練習問題３－１.pdb
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\obj\Debug\net8.0\練習問題３－１.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\練習問題３－１\練習問題３－１\obj\Debug\net8.0\ref\練習問題３－１.dll

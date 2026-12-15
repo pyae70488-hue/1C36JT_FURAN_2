@@ -1,0 +1,16 @@
+﻿<Window x:Class="TM_Renshu2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TM_Renshu2"
+        mc:Ignorable="d"
+            Title="成人チェック" Height="250" Width="300">
+    <Grid>
+        <TextBlock HorizontalAlignment="Left" Margin="50,40,0,0" TextWrapping="Wrap" Text="年齢を入力してください" VerticalAlignment="Top"/>
+        <TextBox x:Name="tbxAge" HorizontalAlignment="Left" Margin="50,80,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <Button Content="チェック" HorizontalAlignment="Left" Margin="190,79,0,0" Width="72" VerticalAlignment="Top" Click="Button_Click"/>
+        <TextBlock x:Name="lblResult" HorizontalAlignment="Left" Margin="50,130,0,0" TextWrapping="Wrap" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>

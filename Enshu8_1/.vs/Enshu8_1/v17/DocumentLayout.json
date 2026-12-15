@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD096FE-0A07-4836-85BD-9599E5952255}|Enshu8_1_Test\\Enshu8_1_Test.csproj|c:\\users\\pyae7\\source\\repos\\enshu8_1\\enshu8_1_test\\realyearservice_test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD096FE-0A07-4836-85BD-9599E5952255}|Enshu8_1_Test\\Enshu8_1_Test.csproj|solutionrelative:enshu8_1_test\\realyearservice_test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD24C44-137B-47F2-9BB2-442C39E9E6B8}|Enshu8_1\\Enshu8_1.csproj|c:\\users\\pyae7\\source\\repos\\enshu8_1\\enshu8_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD24C44-137B-47F2-9BB2-442C39E9E6B8}|Enshu8_1\\Enshu8_1.csproj|solutionrelative:enshu8_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD24C44-137B-47F2-9BB2-442C39E9E6B8}|Enshu8_1\\Enshu8_1.csproj|c:\\users\\pyae7\\source\\repos\\enshu8_1\\enshu8_1\\stubyearservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD24C44-137B-47F2-9BB2-442C39E9E6B8}|Enshu8_1\\Enshu8_1.csproj|solutionrelative:enshu8_1\\stubyearservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD24C44-137B-47F2-9BB2-442C39E9E6B8}|Enshu8_1\\Enshu8_1.csproj|c:\\users\\pyae7\\source\\repos\\enshu8_1\\enshu8_1\\iyearseivice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD24C44-137B-47F2-9BB2-442C39E9E6B8}|Enshu8_1\\Enshu8_1.csproj|solutionrelative:enshu8_1\\iyearseivice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD24C44-137B-47F2-9BB2-442C39E9E6B8}|Enshu8_1\\Enshu8_1.csproj|c:\\users\\pyae7\\source\\repos\\enshu8_1\\enshu8_1\\realyearservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD24C44-137B-47F2-9BB2-442C39E9E6B8}|Enshu8_1\\Enshu8_1.csproj|solutionrelative:enshu8_1\\realyearservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{228e1580-0ef9-329a-bf07-81ebc3dcbf7e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RealYearService_Test.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\Enshu8_1_Test\\RealYearService_Test.cs",
+              "RelativeDocumentMoniker": "Enshu8_1_Test\\RealYearService_Test.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\Enshu8_1_Test\\RealYearService_Test.cs",
+              "RelativeToolTip": "Enshu8_1_Test\\RealYearService_Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:47:29.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StubYearService.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\Enshu8_1\\StubYearService.cs",
+              "RelativeDocumentMoniker": "Enshu8_1\\StubYearService.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\Enshu8_1\\StubYearService.cs",
+              "RelativeToolTip": "Enshu8_1\\StubYearService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:29:39.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IYearSeivice.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\Enshu8_1\\IYearSeivice.cs",
+              "RelativeDocumentMoniker": "Enshu8_1\\IYearSeivice.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\Enshu8_1\\IYearSeivice.cs",
+              "RelativeToolTip": "Enshu8_1\\IYearSeivice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:27:13.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RealYearService.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\Enshu8_1\\RealYearService.cs",
+              "RelativeDocumentMoniker": "Enshu8_1\\RealYearService.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\Enshu8_1\\RealYearService.cs",
+              "RelativeToolTip": "Enshu8_1\\RealYearService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:32:51.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\Enshu8_1\\Program.cs",
+              "RelativeDocumentMoniker": "Enshu8_1\\Program.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\Enshu8_1\\Enshu8_1\\Program.cs",
+              "RelativeToolTip": "Enshu8_1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:27:15.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 7,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{905da7d1-18fd-4a46-8d0f-a5ff58ada9de}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

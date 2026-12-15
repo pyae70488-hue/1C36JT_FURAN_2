@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "復習問題WPF ー１－１C36JT-FURAN", "復習問題WPF ー１－１C36JT-FURAN\復習問題WPF ー１－１C36JT-FURAN.csproj", "{01ECF862-5425-468D-8164-2F8956426427}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{01ECF862-5425-468D-8164-2F8956426427}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01ECF862-5425-468D-8164-2F8956426427}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01ECF862-5425-468D-8164-2F8956426427}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01ECF862-5425-468D-8164-2F8956426427}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {473D754E-F9DD-4219-BC76-6D656772690B}
+	EndGlobalSection
+EndGlobal

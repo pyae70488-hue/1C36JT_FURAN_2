@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\PHYO\PHYO\bin\Debug\net8.0\PHYO.exe
+C:\Users\pyae7\source\repos\PHYO\PHYO\bin\Debug\net8.0\PHYO.deps.json
+C:\Users\pyae7\source\repos\PHYO\PHYO\bin\Debug\net8.0\PHYO.runtimeconfig.json
+C:\Users\pyae7\source\repos\PHYO\PHYO\bin\Debug\net8.0\PHYO.dll
+C:\Users\pyae7\source\repos\PHYO\PHYO\bin\Debug\net8.0\PHYO.pdb
+C:\Users\pyae7\source\repos\PHYO\PHYO\obj\Debug\net8.0\PHYO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\PHYO\PHYO\obj\Debug\net8.0\PHYO.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\PHYO\PHYO\obj\Debug\net8.0\PHYO.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\PHYO\PHYO\obj\Debug\net8.0\PHYO.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\PHYO\PHYO\obj\Debug\net8.0\PHYO.dll
+C:\Users\pyae7\source\repos\PHYO\PHYO\obj\Debug\net8.0\refint\PHYO.dll
+C:\Users\pyae7\source\repos\PHYO\PHYO\obj\Debug\net8.0\PHYO.pdb
+C:\Users\pyae7\source\repos\PHYO\PHYO\obj\Debug\net8.0\PHYO.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\PHYO\PHYO\obj\Debug\net8.0\ref\PHYO.dll

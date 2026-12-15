@@ -1,0 +1,4 @@
+C:\Users\pyae7\source\repos\1C36JT-FURAN(2)\1C36JT-FURAN(2)\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\pyae7\source\repos\1C36JT-FURAN(2)\1C36JT-FURAN(2)\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\pyae7\source\repos\1C36JT-FURAN(2)\1C36JT-FURAN(2)\obj\Debug\net9.0-windows\1C36JT-FURAN(2)_MarkupCompile.cache
+C:\Users\pyae7\source\repos\1C36JT-FURAN(2)\1C36JT-FURAN(2)\obj\Debug\net9.0-windows\1C36JT-FURAN(2)_MarkupCompile.lref

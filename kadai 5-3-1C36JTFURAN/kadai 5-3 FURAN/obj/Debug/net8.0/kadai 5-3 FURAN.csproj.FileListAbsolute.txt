@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\bin\Debug\net8.0\kadai 5-3 FURAN.exe
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\bin\Debug\net8.0\kadai 5-3 FURAN.deps.json
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\bin\Debug\net8.0\kadai 5-3 FURAN.runtimeconfig.json
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\bin\Debug\net8.0\kadai 5-3 FURAN.dll
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\bin\Debug\net8.0\kadai 5-3 FURAN.pdb
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\obj\Debug\net8.0\kadai 5-3 FURAN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\obj\Debug\net8.0\kadai 5-3 FURAN.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\obj\Debug\net8.0\kadai 5-3 FURAN.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\obj\Debug\net8.0\kadai 5-3 FURAN.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\obj\Debug\net8.0\kadai 5-3 FURAN.dll
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\obj\Debug\net8.0\refint\kadai 5-3 FURAN.dll
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\obj\Debug\net8.0\kadai 5-3 FURAN.pdb
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\obj\Debug\net8.0\kadai 5-3 FURAN.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\kadai 5-3 FURAN\kadai 5-3 FURAN\obj\Debug\net8.0\ref\kadai 5-3 FURAN.dll

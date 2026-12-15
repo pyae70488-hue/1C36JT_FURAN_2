@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pyae7\\source\\repos\\Renshu \uFF12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F7CDB91-D5E1-4BB6-B8A0-3F4809621D93}|Renshu \uFF12\\Renshu \uFF12.csproj|c:\\users\\pyae7\\source\\repos\\renshu \uFF12\\renshu \uFF12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F7CDB91-D5E1-4BB6-B8A0-3F4809621D93}|Renshu \uFF12\\Renshu \uFF12.csproj|solutionrelative:renshu \uFF12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pyae7\\source\\repos\\Renshu \uFF12\\Renshu \uFF12\\Program.cs",
+              "RelativeDocumentMoniker": "Renshu \uFF12\\Program.cs",
+              "ToolTip": "C:\\Users\\pyae7\\source\\repos\\Renshu \uFF12\\Renshu \uFF12\\Program.cs",
+              "RelativeToolTip": "Renshu \uFF12\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T02:12:12.675Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

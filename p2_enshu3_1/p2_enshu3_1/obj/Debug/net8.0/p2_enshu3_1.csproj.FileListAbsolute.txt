@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\bin\Debug\net8.0\p2_enshu3_1.exe
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\bin\Debug\net8.0\p2_enshu3_1.deps.json
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\bin\Debug\net8.0\p2_enshu3_1.runtimeconfig.json
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\bin\Debug\net8.0\p2_enshu3_1.dll
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\bin\Debug\net8.0\p2_enshu3_1.pdb
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\obj\Debug\net8.0\p2_enshu3_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\obj\Debug\net8.0\p2_enshu3_1.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\obj\Debug\net8.0\p2_enshu3_1.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\obj\Debug\net8.0\p2_enshu3_1.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\obj\Debug\net8.0\p2_enshu3_1.dll
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\obj\Debug\net8.0\refint\p2_enshu3_1.dll
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\obj\Debug\net8.0\p2_enshu3_1.pdb
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\obj\Debug\net8.0\p2_enshu3_1.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\p2_enshu3_1\p2_enshu3_1\obj\Debug\net8.0\ref\p2_enshu3_1.dll

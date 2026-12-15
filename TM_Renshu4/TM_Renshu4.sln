@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TM_Renshu4", "TM_Renshu4\TM_Renshu4.csproj", "{41FF54DC-CFD5-4D82-8AE0-90B34F190C7C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TM_Renshu4_Test", "TM_Renshu4_Test\TM_Renshu4_Test.csproj", "{BFB33CFE-DA0E-4ABD-A881-1FC57DE6CD5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{41FF54DC-CFD5-4D82-8AE0-90B34F190C7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41FF54DC-CFD5-4D82-8AE0-90B34F190C7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41FF54DC-CFD5-4D82-8AE0-90B34F190C7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41FF54DC-CFD5-4D82-8AE0-90B34F190C7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BFB33CFE-DA0E-4ABD-A881-1FC57DE6CD5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFB33CFE-DA0E-4ABD-A881-1FC57DE6CD5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFB33CFE-DA0E-4ABD-A881-1FC57DE6CD5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFB33CFE-DA0E-4ABD-A881-1FC57DE6CD5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

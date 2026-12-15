@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TM_Renshu2/1.0.0": {
+        "runtime": {
+          "TM_Renshu2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TM_Renshu2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

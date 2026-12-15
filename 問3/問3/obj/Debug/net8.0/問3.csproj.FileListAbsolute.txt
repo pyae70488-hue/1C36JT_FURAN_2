@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\問3\問3\bin\Debug\net8.0\問3.exe
+C:\Users\pyae7\source\repos\問3\問3\bin\Debug\net8.0\問3.deps.json
+C:\Users\pyae7\source\repos\問3\問3\bin\Debug\net8.0\問3.runtimeconfig.json
+C:\Users\pyae7\source\repos\問3\問3\bin\Debug\net8.0\問3.dll
+C:\Users\pyae7\source\repos\問3\問3\bin\Debug\net8.0\問3.pdb
+C:\Users\pyae7\source\repos\問3\問3\obj\Debug\net8.0\問3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\問3\問3\obj\Debug\net8.0\問3.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\問3\問3\obj\Debug\net8.0\問3.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\問3\問3\obj\Debug\net8.0\問3.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\問3\問3\obj\Debug\net8.0\問3.dll
+C:\Users\pyae7\source\repos\問3\問3\obj\Debug\net8.0\refint\問3.dll
+C:\Users\pyae7\source\repos\問3\問3\obj\Debug\net8.0\問3.pdb
+C:\Users\pyae7\source\repos\問3\問3\obj\Debug\net8.0\問3.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\問3\問3\obj\Debug\net8.0\ref\問3.dll

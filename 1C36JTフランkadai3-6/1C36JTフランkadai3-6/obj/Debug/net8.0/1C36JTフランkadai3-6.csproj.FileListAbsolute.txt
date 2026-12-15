@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\bin\Debug\net8.0\1C36JTフランkadai3-6.exe
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\bin\Debug\net8.0\1C36JTフランkadai3-6.deps.json
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\bin\Debug\net8.0\1C36JTフランkadai3-6.runtimeconfig.json
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\bin\Debug\net8.0\1C36JTフランkadai3-6.dll
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\bin\Debug\net8.0\1C36JTフランkadai3-6.pdb
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\obj\Debug\net8.0\1C36JTフランkadai3-6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\obj\Debug\net8.0\1C36JTフランkadai3-6.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\obj\Debug\net8.0\1C36JTフランkadai3-6.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\obj\Debug\net8.0\1C36JTフランkadai3-6.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\obj\Debug\net8.0\1C36JTフランkadai3-6.dll
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\obj\Debug\net8.0\refint\1C36JTフランkadai3-6.dll
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\obj\Debug\net8.0\1C36JTフランkadai3-6.pdb
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\obj\Debug\net8.0\1C36JTフランkadai3-6.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\1C36JTフランkadai3-6\1C36JTフランkadai3-6\obj\Debug\net8.0\ref\1C36JTフランkadai3-6.dll

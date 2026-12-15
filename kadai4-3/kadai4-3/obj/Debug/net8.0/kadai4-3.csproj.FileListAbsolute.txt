@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\obj\Debug\net8.0\kadai4-3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\obj\Debug\net8.0\kadai4-3.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\obj\Debug\net8.0\kadai4-3.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\obj\Debug\net8.0\kadai4-3.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\bin\Debug\net8.0\kadai4-3.exe
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\bin\Debug\net8.0\kadai4-3.deps.json
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\bin\Debug\net8.0\kadai4-3.runtimeconfig.json
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\bin\Debug\net8.0\kadai4-3.dll
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\bin\Debug\net8.0\kadai4-3.pdb
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\obj\Debug\net8.0\kadai4-3.dll
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\obj\Debug\net8.0\refint\kadai4-3.dll
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\obj\Debug\net8.0\kadai4-3.pdb
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\obj\Debug\net8.0\kadai4-3.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\kadai4-3\kadai4-3\obj\Debug\net8.0\ref\kadai4-3.dll

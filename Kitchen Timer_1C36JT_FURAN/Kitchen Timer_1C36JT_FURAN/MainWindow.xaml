@@ -1,0 +1,231 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Liquid Glass Countdown"
+        Height="540" Width="650"
+        MinHeight="480" MinWidth="540"
+        WindowStartupLocation="CenterScreen"
+        Background="#070B16">
+
+    <Window.Resources>
+
+        <RadialGradientBrush x:Key="BackgroundBrush">
+            <GradientStop Color="#243D70" Offset="0"/>
+            <GradientStop Color="#111A31" Offset="0.55"/>
+            <GradientStop Color="#070B16" Offset="1"/>
+        </RadialGradientBrush>
+
+        <Style x:Key="GlassButton" TargetType="Button">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Height" Value="48"/>
+            <Setter Property="Margin" Value="6"/>
+            <Setter Property="Background" Value="#30FFFFFF"/>
+            <Setter Property="BorderBrush" Value="#80FFFFFF"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Cursor" Value="Hand"/>
+
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="ButtonBorder"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="16">
+                            <ContentPresenter
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"/>
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="ButtonBorder"
+                                        Property="Background"
+                                        Value="#60FFFFFF"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="ButtonBorder"
+                                        Property="Opacity"
+                                        Value="0.65"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+    </Window.Resources>
+
+    <Grid Background="{StaticResource BackgroundBrush}">
+
+        <!-- Background glow -->
+        <Ellipse Width="400"
+                 Height="400"
+                 Fill="#3048BFFF"
+                 HorizontalAlignment="Left"
+                 VerticalAlignment="Top"
+                 Margin="-150,-120,0,0"
+                 IsHitTestVisible="False"/>
+
+        <Ellipse Width="350"
+                 Height="350"
+                 Fill="#3038E8C6"
+                 HorizontalAlignment="Right"
+                 VerticalAlignment="Bottom"
+                 Margin="0,0,-120,-120"
+                 IsHitTestVisible="False"/>
+
+        <!-- Apple-inspired glass logo in background -->
+        <Viewbox Width="300"
+                 Height="300"
+                 HorizontalAlignment="Center"
+                 VerticalAlignment="Center"
+                 Opacity="0.24"
+                 IsHitTestVisible="False">
+
+            <Canvas Width="300" Height="300">
+
+                <!-- Leaf -->
+                <Path Data="M 164,48
+                            C 180,25 207,23 222,27
+                            C 220,49 201,68 177,69
+                            C 171,62 167,55 164,48 Z"
+                      Fill="#BFEFFFFF"
+                      Stroke="#DFFFFFFF"
+                      StrokeThickness="2"/>
+
+                <!-- Apple body -->
+                <Path Data="M 148,82
+                            C 125,61 95,70 78,91
+                            C 47,130 63,187 85,220
+                            C 98,240 112,251 129,242
+                            C 145,234 156,234 171,242
+                            C 190,253 204,237 219,214
+                            C 230,197 238,178 239,162
+                            C 211,150 205,113 235,96
+                            C 218,68 182,63 157,83
+                            C 154,85 151,85 148,82 Z"
+                      Fill="#B8F5FFFF"
+                      Stroke="#E8FFFFFF"
+                      StrokeThickness="3"/>
+
+                <!-- Bite-like indentation -->
+                <Ellipse Canvas.Left="215"
+                         Canvas.Top="83"
+                         Width="42"
+                         Height="42"
+                         Fill="#172B50"/>
+
+                <!-- Glass highlight -->
+                <Path Data="M 91,107
+                            C 78,130 81,158 91,176"
+                      Stroke="#FFFFFFFF"
+                      StrokeThickness="6"
+                      StrokeStartLineCap="Round"
+                      Opacity="0.75"
+                      Fill="Transparent"/>
+
+            </Canvas>
+        </Viewbox>
+
+        <!-- Main glass panel -->
+        <Border Width="460"
+                Padding="26"
+                CornerRadius="32"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                BorderThickness="1.5"
+                BorderBrush="#AFFFFFFF">
+
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="#55FFFFFF" Offset="0"/>
+                    <GradientStop Color="#32B9DFFF" Offset="0.3"/>
+                    <GradientStop Color="#253D6090" Offset="0.7"/>
+                    <GradientStop Color="#504B72B5" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+
+            <Border.Effect>
+                <DropShadowEffect Color="#6A9DFF"
+                                  BlurRadius="30"
+                                  ShadowDepth="0"
+                                  Opacity="0.3"/>
+            </Border.Effect>
+
+            <StackPanel>
+
+                <TextBlock Text="COUNTDOWN"
+                           Foreground="#E6FFFFFF"
+                           FontSize="13"
+                           FontWeight="SemiBold"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,18"/>
+
+                <!-- Liquid glass countdown -->
+                <Border CornerRadius="26"
+                        Padding="18"
+                        BorderThickness="1"
+                        BorderBrush="#BFFFFFFF">
+
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                            <GradientStop Color="#55FFFFFF" Offset="0"/>
+                            <GradientStop Color="#20D5EDFF" Offset="0.4"/>
+                            <GradientStop Color="#30A8CFFF" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+
+                    <Border.Effect>
+                        <DropShadowEffect Color="#38E8FF"
+                                          BlurRadius="20"
+                                          ShadowDepth="0"
+                                          Opacity="0.25"/>
+                    </Border.Effect>
+
+                    <StackPanel>
+                        <TextBlock x:Name="TimeText"
+                                   Text="00:00"
+                                   Foreground="White"
+                                   FontSize="72"
+                                   FontFamily="Segoe UI Light"
+                                   HorizontalAlignment="Center"/>
+
+                        <TextBlock Text="MINUTES  ·  SECONDS"
+                                   Foreground="#D5E8FFFF"
+                                   FontSize="10"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,6,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Buttons -->
+                <UniformGrid Columns="2" Rows="2" Margin="0,16,0,0">
+
+                    <Button Content="＋ Minute"
+                            Click="Minute_Click"
+                            Style="{StaticResource GlassButton}"/>
+
+                    <Button Content="＋ Second"
+                            Click="Second_Click"
+                            Style="{StaticResource GlassButton}"/>
+
+                    <Button x:Name="StartStopButton"
+                            Content="▶ Start"
+                            Click="StartStop_Click"
+                            Style="{StaticResource GlassButton}"
+                            Background="#5538E8C6"
+                            BorderBrush="#AA8FFFF0"/>
+
+                    <Button Content="↻ Clear"
+                            Click="Clear_Click"
+                            Style="{StaticResource GlassButton}"/>
+
+                </UniformGrid>
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

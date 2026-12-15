@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "練習問題３－１/1.0.0": {
+        "runtime": {
+          "練習問題３－１.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "練習問題３－１/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

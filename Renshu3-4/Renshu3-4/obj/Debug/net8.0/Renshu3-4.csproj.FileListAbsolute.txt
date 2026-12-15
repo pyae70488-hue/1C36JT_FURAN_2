@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\obj\Debug\net8.0\Renshu3-4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\obj\Debug\net8.0\Renshu3-4.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\obj\Debug\net8.0\Renshu3-4.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\obj\Debug\net8.0\Renshu3-4.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\bin\Debug\net8.0\Renshu3-4.exe
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\bin\Debug\net8.0\Renshu3-4.deps.json
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\bin\Debug\net8.0\Renshu3-4.runtimeconfig.json
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\bin\Debug\net8.0\Renshu3-4.dll
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\bin\Debug\net8.0\Renshu3-4.pdb
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\obj\Debug\net8.0\Renshu3-4.dll
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\obj\Debug\net8.0\refint\Renshu3-4.dll
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\obj\Debug\net8.0\Renshu3-4.pdb
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\obj\Debug\net8.0\Renshu3-4.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\Renshu3-4\Renshu3-4\obj\Debug\net8.0\ref\Renshu3-4.dll

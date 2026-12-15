@@ -1,0 +1,4 @@
+C:\Users\pyae7\source\repos\Renshu8-1\Renshu8-1\obj\Debug\net8.0\Renshu8-1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\Renshu8-1\Renshu8-1\obj\Debug\net8.0\Renshu8-1.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\Renshu8-1\Renshu8-1\obj\Debug\net8.0\Renshu8-1.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\Renshu8-1\Renshu8-1\obj\Debug\net8.0\Renshu8-1.csproj.CoreCompileInputs.cache

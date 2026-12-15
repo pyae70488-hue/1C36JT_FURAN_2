@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "pr2_q2_FURAN/1.0.0": {
+        "runtime": {
+          "pr2_q2_FURAN.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "pr2_q2_FURAN/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

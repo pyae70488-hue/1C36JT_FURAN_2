@@ -1,0 +1,14 @@
+C:\Users\pyae7\source\repos\paiza\paiza\bin\Debug\net8.0\paiza.exe
+C:\Users\pyae7\source\repos\paiza\paiza\bin\Debug\net8.0\paiza.deps.json
+C:\Users\pyae7\source\repos\paiza\paiza\bin\Debug\net8.0\paiza.runtimeconfig.json
+C:\Users\pyae7\source\repos\paiza\paiza\bin\Debug\net8.0\paiza.dll
+C:\Users\pyae7\source\repos\paiza\paiza\bin\Debug\net8.0\paiza.pdb
+C:\Users\pyae7\source\repos\paiza\paiza\obj\Debug\net8.0\paiza.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pyae7\source\repos\paiza\paiza\obj\Debug\net8.0\paiza.AssemblyInfoInputs.cache
+C:\Users\pyae7\source\repos\paiza\paiza\obj\Debug\net8.0\paiza.AssemblyInfo.cs
+C:\Users\pyae7\source\repos\paiza\paiza\obj\Debug\net8.0\paiza.csproj.CoreCompileInputs.cache
+C:\Users\pyae7\source\repos\paiza\paiza\obj\Debug\net8.0\paiza.dll
+C:\Users\pyae7\source\repos\paiza\paiza\obj\Debug\net8.0\refint\paiza.dll
+C:\Users\pyae7\source\repos\paiza\paiza\obj\Debug\net8.0\paiza.pdb
+C:\Users\pyae7\source\repos\paiza\paiza\obj\Debug\net8.0\paiza.genruntimeconfig.cache
+C:\Users\pyae7\source\repos\paiza\paiza\obj\Debug\net8.0\ref\paiza.dll
