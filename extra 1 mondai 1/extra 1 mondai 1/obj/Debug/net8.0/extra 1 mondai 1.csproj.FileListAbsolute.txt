@@ -1,4 +1,0 @@
-C:\Users\pyae7\source\repos\extra 1 mondai 1\extra 1 mondai 1\obj\Debug\net8.0\extra 1 mondai 1.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\pyae7\source\repos\extra 1 mondai 1\extra 1 mondai 1\obj\Debug\net8.0\extra 1 mondai 1.AssemblyInfoInputs.cache
-C:\Users\pyae7\source\repos\extra 1 mondai 1\extra 1 mondai 1\obj\Debug\net8.0\extra 1 mondai 1.AssemblyInfo.cs
-C:\Users\pyae7\source\repos\extra 1 mondai 1\extra 1 mondai 1\obj\Debug\net8.0\extra 1 mondai 1.csproj.CoreCompileInputs.cache

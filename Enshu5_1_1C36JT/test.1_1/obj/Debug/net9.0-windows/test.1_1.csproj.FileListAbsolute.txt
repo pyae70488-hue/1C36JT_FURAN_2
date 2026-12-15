@@ -1,7 +1,0 @@
-C:\Users\pyae7\source\repos\Enshu5_1_1C36JT\test.1_1\bin\Debug\net9.0-windows\.msCoverageSourceRootsMapping_test.1_1
-C:\Users\pyae7\source\repos\Enshu5_1_1C36JT\test.1_1\bin\Debug\net9.0-windows\CoverletSourceRootsMapping_test.1_1
-C:\Users\pyae7\source\repos\Enshu5_1_1C36JT\test.1_1\obj\Debug\net9.0-windows\test.1_1.csproj.AssemblyReference.cache
-C:\Users\pyae7\source\repos\Enshu5_1_1C36JT\test.1_1\obj\Debug\net9.0-windows\test.1_1.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\pyae7\source\repos\Enshu5_1_1C36JT\test.1_1\obj\Debug\net9.0-windows\test.1_1.AssemblyInfoInputs.cache
-C:\Users\pyae7\source\repos\Enshu5_1_1C36JT\test.1_1\obj\Debug\net9.0-windows\test.1_1.AssemblyInfo.cs
-C:\Users\pyae7\source\repos\Enshu5_1_1C36JT\test.1_1\obj\Debug\net9.0-windows\test.1_1.csproj.CoreCompileInputs.cache
